@@ -134,6 +134,25 @@ export default function Home() {
             <h2 className="text-3xl font-semibold bg-gradient-to-r from-green-600 via-indigo-500 to-sky-500 bg-clip-text text-transparent inline-block">Experience</h2>
 
             <div className="space-y-8">
+            <div className="flex items-center justify-between">
+              <div className="space-y-1">
+                <p className="font-semibold text-lg">Full Stack Web Developer</p>
+                <p className="text-blue-600 dark:text-blue-400">TechnoWorld Solutions</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">May, 2024 - October, 2026</p>
+              </div>
+            </div>
+            <p className="text-gray-600 text-sm dark:text-gray-400 max-w-2xl">
+              <span className="text-black dark:text-white font-semibold">Full Stack Developer</span> with hands-on experience in developing and maintaining responsive web applications using modern <span className="text-black dark:text-white font-semibold">frontend</span> and <span className="text-black dark:text-white font-semibold">backend</span> technologies. Proficient in building clean, user-friendly interfaces and implementing reliable server-side logic to deliver scalable software solutions.
+            </p>
+            <p className="text-gray-600 text-sm dark:text-gray-400 max-w-2xl">
+              Skilled in designing and integrating <span className="text-black dark:text-white font-semibold">RESTful APIs</span> to enable seamless communication between frontend interfaces and backend services. Experienced in working with <span className="text-black dark:text-white font-semibold">databases</span> to design schemas, manage data efficiently, and implement smooth <span className="text-black dark:text-white font-semibold">CRUD</span> operations across applications.
+            </p>
+            <p className="text-gray-600 text-sm dark:text-gray-400 max-w-2xl">
+              Focused on identifying and resolving bugs, optimizing overall <span className="text-black dark:text-white font-semibold">application performance</span>, and ensuring reliable functionality across features. Collaborated closely on delivering maintainable code and user-centric software solutions tailored to project requirements.
+            </p>
+          </div>
+
+            <div className="space-y-8">
               <div className="flex items-center justify-between">
                 <div className="space-y-1">
                   <p className="font-semibold text-lg">Full Stack Developer</p>
